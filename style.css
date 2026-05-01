@@ -1,0 +1,183 @@
+body {
+  font-family: Arial;
+  direction: rtl;
+  margin: 0;
+  background: #eef7ff;
+}
+
+header {
+  background: linear-gradient(90deg,#0077b6,#00b4d8);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  background: #0096c7;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+  padding: 100px;
+  color: white;
+  text-align: center;
+}
+
+section {
+  margin: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #0077b6;
+  color: white;
+  border: none;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #023e8a;
+}
+
+footer {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.question {
+  margin-bottom: 15px;
+}
+
+#toggleMode {
+  padding: 8px 15px;
+  border: none;
+  background: white;
+  color: black;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark header {
+  background: #1e1e1e;
+}
+
+.dark nav {
+  background: #222;
+}
+
+.dark section {
+  background: #1e1e1e;
+  color: white;
+}
+
+.dark footer {
+  background: #1e1e1e;
+}
+
+.dark button {
+  background: #333;
+  color: white;
+}
+
+
+img, iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    display: block;
+    margin: 5px;
+    font-size: 14px;
+  }
+
+  .hero {
+    padding: 40px;
+    font-size: 18px;
+  }
+
+  section {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
+
+@media (max-width: 480px) {
+
+  header h1 {
+    font-size: 18px;
+  }
+
+  .hero {
+    padding: 30px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+}
+
+section {
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+iframe {
+  border-radius: 10px;
+}
+
+video {
+  width: 100%;
+  max-height: 500px;
+  border-radius: 12px;
+  object-fit: cover;
+}

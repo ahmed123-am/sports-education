@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تعلم سباحة الكرول</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🏊‍♂️ تعلم سباحة الكرول</h1>
+  <p>موقع تعليمي بسيط لتعلم السباحة</p>
+  <button id="toggleMode">🌙</button>
+</header>
+
+<nav>
+  <a href="#body">وضع الجسم</a>
+  <a href="#arms">الذراع</a>
+  <a href="#legs">الرجل</a>
+  <a href="#breathing">التنفس</a>
+  <a href="#video">فيديو</a>
+  <a href="#back">سباحة الظهر</a>
+  <a href="#quiz">اختبار</a>
+</nav>
+
+<section class="hero">
+  <h2>ابدأ رحلتك في تعلم سباحة الكرول</h2>
+</section>
+
+<section id="body">
+  <h2>وضع الجسم</h2>
+  <img src="image/body.jpg">
+  <img src="image/body1.jpg">
+  <img src="image/body2.jpg">
+  <p>يجب أن يكون الجسم مستقيمًا وأفقيًا لتقليل مقاومة الماء.</p>
+</section>
+
+<section id="arms">
+  <h2>حركة الذراع</h2>
+  <img src="image/arm.jpg">
+  <img src="image/arm1.jpg">
+  <img src="image/arm2.jpg">
+  <p>حركة تبادلية: دخول الماء → سحب → دفع → رجوع.</p>
+</section>
+
+<section id="legs">
+  <h2>حركة الرجل</h2>
+  <img src="image/leg.jpg">
+  <img src="image/leg1.jpg">
+  <img src="image/leg2.jpg">
+  <p>ضربات سريعة وخفيفة من الفخذ.</p>
+</section>
+
+<section id="breathing">
+  <h2>التنفس</h2>
+  <img src="image/breath.jpg">
+  <img src="image/breath1.jpg">
+  <img src="image/breath3.jpg">
+  <p>لف الرأس جانبًا وأخذ النفس بسرعة.</p>
+</section>
+
+<section id="video">
+  <h2>فيديو تعليمي</h2>
+
+  <video controls>
+    <source src="v2.mp4" type="video/mp4">
+  </video>
+
+</section>
+
+<section id="back">
+  <h2>سباحة الظهر (Backstroke)</h2>
+
+<section class="hero">
+  <h2>ابدأ رحلتك في تعلم سباحة الظهر</h2>
+</section>
+
+<section>
+  <h2>وضع الجسم</h2>
+  <img src="image/Bb1.jpg" alt="">
+  <img src="image/Bb2.jpg" alt="">
+  <img src="image/Bb4.jpg" alt="">
+  <p>الجسم يكون ممدود على الظهر والرأس ثابت.</p>
+  </section>
+
+   <section>
+  <h2>حركة الذراع</h2>
+  <img src="image/Ba1.jpg" alt="">
+  <img src="image/Ba2.jpg" alt="">
+  <img src="image/Ba3.jpg" alt="">
+  <p>الذراع تتحرك بالتبادل من فوق الرأس إلى الخلف.</p>
+  </section>
+
+  <section>
+  <h2>حركة الرجل</h2>
+  <img src="image/Bl1.jpg" alt="">
+  <img src="image/Bl2.jpg" alt="">
+  <img src="image/Bl3.jpg" alt="">
+  <p>ضربات خفيفة وسريعة مثل الكرول.</p>
+  </section>
+
+   <section>
+  <h2>التنفس</h2>
+  <img src="image/Br1.jpg" alt="">
+  <img src="image/Br2.jpg" alt="">
+<img src="image/Br3.jpg" alt="">
+  <p>التنفس طبيعي لأن الوجه خارج الماء.</p>
+  </section>
+
+</section>
+
+<section>
+  <h2>فيديو سباحة الظهر</h2>
+      <video controls>
+    <source src="v1.mp4" type="video/mp4">
+  </video>
+</section>
+
+<section id="quiz">
+  <h2>اختبر نفسك</h2>
+
+ <div class="question">
+  <p>1- ما الوضع الصحيح للجسم؟</p>
+  <button onclick="checkAnswer(1,'a')">مستقيم</button>
+  <button onclick="checkAnswer(1,'b')">منحني</button>
+  <p id="q1"></p>
+</div>
+
+<div class="question">
+  <p>2- حركة الرجل تكون من؟</p>
+  <button onclick="checkAnswer(2,'a')">الفخذ</button>
+  <button onclick="checkAnswer(2,'b')">الركبة فقط</button>
+  <p id="q2"></p>
+</div>
+
+<div class="question">
+  <p>3- التنفس يكون؟</p>
+  <button onclick="checkAnswer(3,'a')">جانبي</button>
+  <button onclick="checkAnswer(3,'b')">للأمام</button>
+  <p id="q3"></p>
+</div>
+
+<div class="question">
+  <p>4- سباحة الظهر تكون؟</p>
+  <button onclick="checkAnswer(4,'a')">على الظهر</button>
+  <button onclick="checkAnswer(4,'b')">على البطن</button>
+  <p id="q4"></p>
+</div>
+
+<h3 id="finalResult"></h3>
+</section>
+
+<footer>
+  <p>© 2026 | Developed by AHMED GALAL</p>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
